@@ -46,6 +46,8 @@ _helperRolls_.**_rollsForAction**
  * Policy of critical successes and goofs
  * Action is consumed as step
  * Shows Chat message
+   * _helperRolls_.**_getMessageRollForAction**
+   * _helperMessages_.**chatMessage**
 
 ## First Combat Message
 
