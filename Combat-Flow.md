@@ -46,3 +46,35 @@ _helperRolls_.**_rollsForAction**
  * Policy of critical successes and goofs
  * Action is consumed as step
  * Shows Chat message
+
+## First Combat Message
+
+### Generating content
+_helperRolls_.**_getMessageRollForAction**
+
+#### Actor Section
+_helperRolls_.**_getMessageRoll_Actor**
+
+#### Roll Bonifications
+_helperRolls_.**_getMessageRoll_Bonif**
+
+#### Roll Result
+_helperRolls_.**_getMessageRoll_Result**
+
+#### Action Section
+_helperRolls_.**_getMessageAction**
+
+#### Weapon Section
+_helperRolls_.**_getMessageWeapon**
+
+#### Spell Section
+_helperRolls_.**_getMessageSpell**
+
+#### Damage Section
+_helperRolls_.**_getMessageDamage**
+
+#### Targets stickers
+_helperRolls_.**_getMessageTargets**
+
+#### History/Help Tab
+_helperRolls_.**_getMessageHelpTab**
