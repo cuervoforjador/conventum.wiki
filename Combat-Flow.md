@@ -36,7 +36,7 @@ _helperSheetCombat_.**playWeapon**
  * asks for leveld roll [action :: rolls.leveled]
 
 ### Rolling
-_helperRolls_.**rollAction** 
+_helperRolls_.**rollAction** <br>
     passed to rollsForAction (depending on whether it asks for levels)
 
 ### Evaluating the roll
