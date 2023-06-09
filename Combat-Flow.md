@@ -2,20 +2,32 @@
 
 * Playing weapon
   * selector: **_a.playWeapon_**
-  * process: _helperSheetCombat_.**selectTargetsAndPlayWeapon**(_actor, action, weaponID_)
+  * process: _helperSheetCombat_.**selectTargetsAndPlayWeapon**
 
 * Playing skill as combat-action (example dodge)
   * selector: **_a.playSkill_**
-  * process: _helperRolls_.**helperRolls**(_actor, path, leveled, formula, actionID_)
+  * process: _helperRolls_.**helperRolls**
 
 * Playing spell
   * selector: **_a.playSpell_**
-  * process: _helperSheetMagic_.**playSpell**(_actor, spellID_)
+  * process: _helperSheetMagic_.**playSpell**
 
-# Playing weapong Flow
+# Playing weapon Flow
 
->Targets Dialog
->>Targeting <br>
-  helperSheetCombat.**setTargetPlayWeapon**(_actor, targetActorId, action, weaponID_ )
->>>Evaluating weapon <br>
-  helperSheetCombat.**playWeapon**
+### Targets dialog
+_helperSheetCombat_.**selectTargetsAndPlayWeapon**
+ * add Combatants [action :: target.combatants]
+ * add Myself [action :: target.myself]
+ * add Last combatant played [action :: target.lastPlayed]
+ * add Last attacker [action :: target.lastAttacker]
+ * add Last defender [action :: target.lastDefender]
+
+
+### Targeting
+_helperSheetCombat_.**setTargetPlayWeapon**
+ * updates encounter -> encounter.system.step.targets
+ * updates user targets (in canvas)
+
+
+### Evaluating weapon
+_helperSheetCombat_.**playWeapon**
