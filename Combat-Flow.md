@@ -16,11 +16,11 @@
 
 ### Targets dialog
 _helperSheetCombat_.**selectTargetsAndPlayWeapon**
- * add Combatants [action :: target.combatants]
- * add Myself [action :: target.myself]
- * add Last combatant played [action :: target.lastPlayed]
- * add Last attacker [action :: target.lastAttacker]
- * add Last defender [action :: target.lastDefender]
+ * adds Combatants [action :: target.combatants]
+ * adds Myself [action :: target.myself]
+ * adds Last combatant played [action :: target.lastPlayed]
+ * adds Last attacker [action :: target.lastAttacker]
+ * adds Last defender [action :: target.lastDefender]
 
 
 ### Targeting
@@ -31,3 +31,18 @@ _helperSheetCombat_.**setTargetPlayWeapon**
 
 ### Evaluating weapon
 _helperSheetCombat_.**playWeapon**
+ * evaluates penalties and modifiers applied to **Combat skill**
+ * evaluates penalties and modifiers applied to **Damage**
+ * asks for leveld roll [action :: rolls.leveled]
+
+### Rolling
+_helperRolls_.**rollAction** 
+ >>> passed to rollsForAction (depending on whether it asks for levels)
+
+### Evaluating the roll
+_helperRolls_.**_rollsForAction** 
+ * Localization applies if it has been specified in the encounter Step
+ * Assess luck
+ * Policy of critical successes and goofs
+ * Action is consumed as step
+ * Shows Chat message
