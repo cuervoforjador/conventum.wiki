@@ -49,7 +49,7 @@ _helperRolls_.**_rollsForAction**
    * _helperRolls_.**_getMessageRollForAction**
    * _helperMessages_.**chatMessage**
 
-## First Combat Message
+# First Combat Message
 
 ### Generating content
 _helperRolls_.**_getMessageRollForAction**
@@ -80,3 +80,45 @@ _helperRolls_.**_getMessageTargets**
 
 #### History/Help Tab
 _helperRolls_.**_getMessageHelpTab**
+
+# Applying damage
+
+### Trigger
+* _Event_ ::clicking on the chat message
+  * selector: **_a._rollDamage_**
+  * preProcess: _HookEvents_.**_rollDamage**
+  * process: _helperSheetCombat_.**rollDamage**
+
+### Rolling Damage
+_helperSheetCombat_.**rollDamage** 
+ * Updates chat message
+ * Applies damage to each of the targets
+
+### Applying Damage
+_helperSheetCombat_.**applyDamage**
+ * Evaluates locations
+   * Location roll
+   * Focused localization (by Action -> its remembered in the step)
+
+ * Evaluates Armor protection
+   * Applies modifiers
+      * Direct Mod: [action :: armor.mod.protection]
+      * Indirect by TargetProtection: [action :: armor.mod.targetProtection]
+      * Cumulative effect: [action :: armor.mod.stack]
+      * Without protection: [action :: armor.noProtection] // [spell:: damage.noArmor]
+
+ * Applies damage to Target (Hit Points)
+ 
+ * Evaluates Armor endurance
+   * Applies modifiers
+      * Direct Mod: [action :: armor.mod.endurance]
+      * Indirect by TargetProtection: [action :: armor.mod.targetEndurance]
+      * Cumulative effect: [action :: armor.mod.stack]
+
+ * Applies damage to Armor (Endurance Points)
+ * Case: Destroy armor -> _helperSheetArmor_.**destroyArmor**
+ * Bubble Message
+ * Shows Chat message
+   * generates a plain message text
+   * _helperMessages_.**chatMessage**
+   
