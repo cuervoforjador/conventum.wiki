@@ -37,7 +37,7 @@ _helperSheetCombat_.**playWeapon**
 
 ### Rolling
 _helperRolls_.**rollAction** 
- >>> passed to rollsForAction (depending on whether it asks for levels)
+    passed to rollsForAction (depending on whether it asks for levels)
 
 ### Evaluating the roll
 _helperRolls_.**_rollsForAction** 
