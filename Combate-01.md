@@ -13,11 +13,4 @@ _El director de juego decide generar dos combates independientes._
 
 ![image](https://github.com/cuervoforjador/conventum/assets/77968758/205a2781-4b86-44a8-a86d-11a42bf432fc)
 
-<br>
-![image](https://github.com/cuervoforjador/conventum/assets/77968758/55580ff3-84eb-4296-98f6-b3f92009bb4e)
-<br>
-![image](https://github.com/cuervoforjador/conventum/assets/77968758/5fbe482d-9946-4be0-879d-8a1eea49de41)
-<br>
-![image](https://github.com/cuervoforjador/conventum/assets/77968758/d8a0bb4b-19c6-4b64-93c6-e6d8343cfa84)
-<br>
 
