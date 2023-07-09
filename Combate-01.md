@@ -19,8 +19,18 @@ _El director de juego decide generar dos combates independientes.<br><br>_
 _En el primer combate, el director de juego decide aplicar una bonificación de +4 en iniciativa a cada uno de los dos asaltantes._
 <br>
 <br>
+![image](https://github.com/cuervoforjador/conventum/assets/77968758/f632365d-70d6-4657-97c9-4408e0b5ef85)
+<br>
+_Nada mas generar el combate, el director de juego crea el encuentro haciendo click sobre el botón **AQ**_
+<br>
+<br>
+![image](https://github.com/cuervoforjador/conventum/assets/77968758/f1620cf5-ca9f-4c9e-8fbf-499d5244de30)
+<br>
+_Los objetos encuentro son Items con funciones de repositorio de acciones... en breve lo veremos con mas detalle._
+<br>
+<br>
 ![image](https://github.com/cuervoforjador/conventum/assets/77968758/a9d4a99e-c90d-41a9-bb1c-9980c23a1bab)
 <br>
-_Los jugadores lanzan 1d10 para calcular su iniciativa y automáticamente el sistema ordena la tabla en función del resultado total.<br>_
+_Volviendo al combate, los jugadores lanzan 1d10 para calcular su iniciativa y automáticamente el sistema ordena la tabla en función del resultado total.<br>_
 _Zanate tiene la mayor iniciativa mientras que Corvus es el último, por lo que será el primero en decidir acción._
 
