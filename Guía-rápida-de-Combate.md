@@ -141,7 +141,7 @@ Por las plumas!. Corvus consigue parar el ataque de Corneja. Por lo que automát
 <br>
 ![image](https://github.com/cuervoforjador/conventum/assets/77968758/53c22377-4288-4d9f-9d9a-993251dc9497)
 <br>
-_Es el momento de la revancha. Con su espada, Corvus ataca con éxito a Zanate.
+_Es el momento de la revancha. Con su espada, Corvus ataca con éxito a Zanate._
 <br>
 <br>
 ![image](https://github.com/cuervoforjador/conventum/assets/77968758/240f9429-b895-4898-8021-0299011a90ae)
@@ -162,7 +162,7 @@ _El escudo se lleva 2 puntos de Daño y el sistema automáticamente resta este d
 <br>
 ![image](https://github.com/cuervoforjador/conventum/assets/77968758/d504ece2-6594-4ed2-b6d2-41eaacacfed8)
 <br>
-_Que de 30 pasa a una resistencia de 28. Todavía podrá seguir usándolo... pero a este paso no por mucho tiempo.
+_Que de 30 pasa a una resistencia de 28. Todavía podrá seguir usándolo... pero a este paso no por mucho tiempo._
 <br>
 <br>
 
