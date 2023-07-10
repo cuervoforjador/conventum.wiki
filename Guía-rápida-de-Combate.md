@@ -38,6 +38,8 @@ _Zanate tiene la mayor iniciativa mientras que Corvus es el último, por lo que 
 <br>
 _A través de la macro de Acciones, Corvus observa las acciones disponibles de su ficha._
 <br>
+**En la versión actual, se muestran algunas acciones únicamente como ejemplos**. Los directores de juego pueden crear nuevas a través de sus múltiples opciones de configuración.
+<br>
 <br>
 ![image](https://github.com/cuervoforjador/conventum/assets/77968758/81004816-4089-406f-b3d4-6f1aee7f039b)
 <br>
