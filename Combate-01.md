@@ -55,7 +55,7 @@ _Y a continuación, un ataque cuerpo a cuerpo._
 _En el objeto de Encuentro, ya aparecen las dos acciones de Corvus.<br>_
 <br>
 <br>
-_Corneja decir atacar cuerpo a cuerpo y esquivar.<br>_
+_Corneja decide atacar cuerpo a cuerpo y esquivar.<br>_
 _Mientras que Zanate decide tambien atacar cuerpo a cuerpo y a continuación realizar una parada con escudo._
 <br>
 <br>
@@ -112,5 +112,59 @@ _45 de 45!!. Por los pelos. Zanate golpea al pobre Corvus con su estoque.<br>Com
 ![image](https://github.com/cuervoforjador/conventum/assets/77968758/8b058347-4b81-4a73-a7af-471ffef2c0c4)
 <br>
 _A continuación, Zanate hace click sobre los dados para calcular el daño y la localización del ataque._
+<br>
+<br>
+![image](https://github.com/cuervoforjador/conventum/assets/77968758/3e174317-ec74-4a4d-85eb-46ae9c8d7736)
+<br>
+_7 puntos de daño en la Pierna, lo que se traduce como 4 puntos de vida.
+<br>
+<br>
+![image](https://github.com/cuervoforjador/conventum/assets/77968758/3afd15df-4a88-4773-8e97-2aa9b5a17529)
+<br>
+_En la esquina superior izquierda de cada mensaje de acción, podemos ver una lista detallada de como se ha realizado los cálculos y que modificadores y bonificaciones se han aplicado._
+<br>
+<br>
+![image](https://github.com/cuervoforjador/conventum/assets/77968758/33038853-d271-404f-b6fe-7dc7531905db)
+<br>
+_A continuación le toca a Corneja atacar a Corvus causándole un daño de 1d6+1+1d4 gracias a su bonificador de daño._
+<br>
+<br>
+![image](https://github.com/cuervoforjador/conventum/assets/77968758/87dd8301-1c13-495a-b523-0d7141309c2e)
+<br>
+_Corvus lleva su espada en la mano diestra y un cuchillo Almarada en la izquierda.<br>Como Corvus ha elegido realizar una parada con arma, solo va a poder llevarla a cabo con la Almarada y al tenerla en la mano izquierda, le supondrá una penalización._
+<br>
+<br>
+![image](https://github.com/cuervoforjador/conventum/assets/77968758/0567abd4-47d9-41f1-89a1-56e3c12cc470)
+<br>
+Por los pelos!. Corvus consigue parar el ataque de Corneja. Por lo que automáticamente, el indicador de daño de Corneja desaparece del mensaje.
+<br>
+<br>
+![image](https://github.com/cuervoforjador/conventum/assets/77968758/53c22377-4288-4d9f-9d9a-993251dc9497)
+<br>
+_Es el momento de la revancha. Corvus ataca con éxito a Zanate con su Espada.
+<br>
+<br>
+![image](https://github.com/cuervoforjador/conventum/assets/77968758/240f9429-b895-4898-8021-0299011a90ae)
+<br>
+_Según el objeto de Encuentro, ya solo quedan dos acciones, dos defensivas, la de Zanate y la de Corneja.<br>_
+_Para llevar a cabo la parada con escudo, Zanate, hace uso del Broquel._
+<br>
+<br>
+![image](https://github.com/cuervoforjador/conventum/assets/77968758/6ab074ec-d2ce-461c-8353-dbb785878b2b)
+<br>
+_Zánate ha conseguido un éxito. Sin embargo, el daño del arma no desapare en el mensaje como en el caso anterior. Corvus tiene que tirar ese daño para saber el daño que el Escudo de Zanate absorberá._
+<br>
+<br>
+![image](https://github.com/cuervoforjador/conventum/assets/77968758/07f5b983-761a-4ba2-80a9-8eb8e6491635)
+<br>
+_El escudo se lleva 2 puntos de Daño y el sistema automáticamente resta este daño al escudo._
+<br>
+<br>
+![image](https://github.com/cuervoforjador/conventum/assets/77968758/d504ece2-6594-4ed2-b6d2-41eaacacfed8)
+<br>
+_Que de 30 pasa a una resistencia de 28. Todavía podrá seguir usándolo... pero a este paso no por mucho tiempo.
+<br>
+<br>
+
 
 
