@@ -1,4 +1,3 @@
-# Combate
 
 ![image](https://github.com/cuervoforjador/conventum/assets/77968758/3585a8ae-6abb-4150-a993-b4ebeaee4c10)
 
@@ -116,7 +115,7 @@ _A continuación, Zanate hace click sobre los dados para calcular el daño y la 
 <br>
 ![image](https://github.com/cuervoforjador/conventum/assets/77968758/3e174317-ec74-4a4d-85eb-46ae9c8d7736)
 <br>
-_7 puntos de daño en la Pierna, lo que se traduce como 4 puntos de vida.
+_7 puntos de daño en la Pierna, lo que se traduce como 4 puntos de vida que se restan automáticamente de la ficha de Corvus._
 <br>
 <br>
 ![image](https://github.com/cuervoforjador/conventum/assets/77968758/3afd15df-4a88-4773-8e97-2aa9b5a17529)
