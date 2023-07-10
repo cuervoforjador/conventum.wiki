@@ -1,4 +1,3 @@
-
 ![image](https://github.com/cuervoforjador/conventum/assets/77968758/3585a8ae-6abb-4150-a993-b4ebeaee4c10)
 
 _Corvus y Grajus caminan despreocupados por el camino empedrado que cruza el bosque hacia Corvilla.<br>_
