@@ -26,7 +26,7 @@ En modo libro la ficha va encajada al marco de la ventana principal.
 
 ![image](https://github.com/user-attachments/assets/8601d5a9-6be5-41c7-95ec-05ae4cd3c843)
 
-## Cambiar imagen del personaje
+## Cambiar la imagen del personaje
 
 * A través del icono de la barra superior.
 
