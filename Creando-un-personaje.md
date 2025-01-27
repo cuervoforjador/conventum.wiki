@@ -36,10 +36,20 @@ En modo libro la ficha va encajada al marco de la ventana principal.
 
 ![image](https://github.com/user-attachments/assets/6fc9ac9a-40fd-4754-8765-d46654bdf845)
 
-# Características principales
+## Características principales
 
 * Se puede modificar el valor de las características principales directamente, situandonos sobre ellas y moviendo la rueda del ratón sin necesidad de escribir...
 
 * Junto al valor de las características, aparece un pequeño modificador (+0). Se trata de un modificador temporal que aplica a la característica principal y que el director de juego puede usar a su voluntad. Este modificador se tiene en cuenta en tiradas de características y en todos los valores de éstas (competencias, tiradas enfrentadas, ...)
 
 ![image](https://github.com/user-attachments/assets/d2aa1b01-c72a-4851-b456-8ec2a74ff02c)
+
+## Puntos de vida
+
+* Al modificar la característica de Resistencia, los puntos de vida máximos cambian inmediatamente, así como los valores derivados de estos, (herida grave, ...)
+* Inicialmente el personaje aparece con 0 puntos de vida. Puedes poner los máximos de forma manual, a través de la esfera roja. Tanto el estatus, como la barra de salud cambiará inmediatamente.
+
+![image](https://github.com/user-attachments/assets/6778fd55-3e27-4a15-a12a-f3d3bc808e26)
+
+![image](https://github.com/user-attachments/assets/93d77443-c23e-49e3-b0f0-e6b3143a2f79)
+
