@@ -36,3 +36,10 @@ En modo libro la ficha va encajada al marco de la ventana principal.
 
 ![image](https://github.com/user-attachments/assets/6fc9ac9a-40fd-4754-8765-d46654bdf845)
 
+# Características principales
+
+* Se puede modificar el valor de las características principales directamente, situandonos sobre ellas y moviendo la rueda del ratón sin necesidad de escribir...
+
+* Junto al valor de las características, aparece un pequeño modificador (+0). Se trata de un modificador temporal que aplica a la característica principal y que el director de juego puede usar a su voluntad. Este modificador se tiene en cuenta en tiradas de características y en todos los valores de éstas (competencias, tiradas enfrentadas, ...)
+
+![image](https://github.com/user-attachments/assets/d2aa1b01-c72a-4851-b456-8ec2a74ff02c)
