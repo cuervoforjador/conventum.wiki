@@ -7,7 +7,7 @@
 
 ![image](https://github.com/user-attachments/assets/25bd8a7e-bc99-4db6-8a74-ac16a468ede6)
 
-# Como configurar el mundo
+# Cómo configurar el mundo
 
 * A través del menú Configure Settings...
 
