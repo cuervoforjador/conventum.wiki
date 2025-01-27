@@ -8,7 +8,7 @@
 
 ![image](https://github.com/user-attachments/assets/41e4fce8-98e8-4af0-bf4b-44950f3fb722)
 
-# Ficha de Personaje: Portada Inicial.
+# Portada Inicial.
 
 ## Mover, desplazar la ficha (en modo Portada)
 
@@ -53,3 +53,25 @@ En modo libro la ficha va encajada al marco de la ventana principal.
 
 ![image](https://github.com/user-attachments/assets/93d77443-c23e-49e3-b0f0-e6b3143a2f79)
 
+# Menú principal de la Ficha
+
+* Al desplazar el ratón sobre el interior de la portada, aparece el menú principal de la Ficha
+
+![image](https://github.com/user-attachments/assets/40dbb8ec-3871-4086-b056-a361abc6c0d8)
+
+# Ficha extendida
+
+* Al hacer click sobre cualquier opción del menú principal, aparece la ficha extendida (modo libro) de nuestro personaje.
+* Esta ficha extendida no se puede mover ni desplazar, pero se puede reducir el tamaño para visualizar la barra lateral de mensajes.
+
+![image](https://github.com/user-attachments/assets/dd15fa6b-b925-4363-a645-76db617c74f3)
+
+## Reducir la ficha extendida
+
+* A través del icono superior de reducir ficha, se puede reducir o ampliar ésta, y así visualizar la barra lateral de mensajes.
+
+![image](https://github.com/user-attachments/assets/ff465fd8-c3a9-4529-a680-889699697445)
+
+![image](https://github.com/user-attachments/assets/3f797491-a065-4102-9250-8acf6bf04f0f)
+
+* **IMPORTANTE!:** Aunque la ficha esté reducida, no se puede desplazar ni tampoco seleccionar otros item del mapa. El fondo aparece negro y opaco. Para cambiar de ficha o interactuar sobre el mapa será necesario cerrar la ficha (A través del icono superior derecha X)
