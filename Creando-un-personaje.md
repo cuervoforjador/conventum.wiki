@@ -59,7 +59,7 @@ En modo libro la ficha va encajada al marco de la ventana principal.
 
 ![image](https://github.com/user-attachments/assets/40dbb8ec-3871-4086-b056-a361abc6c0d8)
 
-# Ficha extendida
+# Ficha extendida (modo libro)
 
 * Al hacer click sobre cualquier opción del menú principal, aparece la ficha extendida (modo libro) de nuestro personaje.
 * Esta ficha extendida no se puede mover ni desplazar, pero se puede reducir el tamaño para visualizar la barra lateral de mensajes.
